@@ -10,7 +10,7 @@
 **Live Application:** https://university-journey-planner.vercel.app\
 **GitHub Repository:**
 https://github.com/DMN-Security/university-journey-planner\
-**Developer:** Dozie Dominion
+**Developer:** Dozie Dominion for Team Amplify
 
 ------------------------------------------------------------------------
 
@@ -292,7 +292,7 @@ The platform is designed to distinguish:
 
 Unverified registration information remains unpublished until reviewed.
 
-## 4. Security and Privacy Considerations
+<!-- ## 4. Security and Privacy Considerations
 
 Security has been incorporated into the application's database and
 authentication design.
@@ -314,9 +314,9 @@ Students maintain their own physical receipts.
 
 **Student reminder:** Keep all your receipts safe after every payment.
 
-Security testing and review should continue as the application expands.
+Security testing and review should continue as the application expands. -->
 
-## 5. Demonstration Guide
+<!-- ## 5. Demonstration Guide
 
 The following sequence can be used when presenting the project to
 judges.
@@ -359,7 +359,7 @@ Show:
 -   Initial-planning and later-stage fee sections.
 
 Explain that the platform helps students plan expenses without
-collecting payments.
+collecting payments. -->
 
 <!-- ### Demonstration 4: Student Account
 
@@ -395,7 +395,7 @@ its information awaits confirmation.
 This demonstrates the platform's approach to avoiding the publication of
 unverified institutional instructions. -->
 
-## 5. Current MVP Scope
+## 4. Current MVP Scope
 
 The current MVP includes:
 
@@ -417,7 +417,7 @@ reference data.
 The Fee Planner contains 22 initial-planning fee items and 7 later-stage
 items.
 
-## 6. Future Development Roadmap
+## 5. Future Development Roadmap
 
 ### Phase 1: Pilot validation
 
@@ -443,7 +443,7 @@ items.
 -   Adapt the platform to institution-specific academic structures.
 -   Build a scalable university information network.
 
-## 7. Project Links
+## 6. Project Links
 
 **Live Application:**\
 https://university-journey-planner.vercel.app
