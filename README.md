@@ -361,7 +361,7 @@ Show:
 Explain that the platform helps students plan expenses without
 collecting payments.
 
-### Demonstration 4: Student Account
+<!-- ### Demonstration 4: Student Account
 
 Register or log in with a demonstration account.
 
@@ -393,9 +393,9 @@ checklists. The current pilot guide is intentionally unpublished while
 its information awaits confirmation.
 
 This demonstrates the platform's approach to avoiding the publication of
-unverified institutional instructions.
+unverified institutional instructions. -->
 
-## 6. Current MVP Scope
+## 5. Current MVP Scope
 
 The current MVP includes:
 
@@ -417,7 +417,7 @@ reference data.
 The Fee Planner contains 22 initial-planning fee items and 7 later-stage
 items.
 
-## 7. Future Development Roadmap
+## 6. Future Development Roadmap
 
 ### Phase 1: Pilot validation
 
@@ -443,7 +443,7 @@ items.
 -   Adapt the platform to institution-specific academic structures.
 -   Build a scalable university information network.
 
-## 8. Project Links
+## 7. Project Links
 
 **Live Application:**\
 https://university-journey-planner.vercel.app
